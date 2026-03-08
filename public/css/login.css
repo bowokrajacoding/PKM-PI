@@ -1,0 +1,182 @@
+/* General Body Styles */
+body, html {
+    height: 100vh !important;
+    margin: 0 !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+}
+
+/* Top Logos Container */
+.top-logos {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    z-index: 999; /* Increased z-index */
+}
+
+.logo-spermata, .logo-puskesmas {
+    height: 50px;
+}
+
+/* Main Login Wrapper */
+.main-login-wrapper {
+    display: flex;
+    flex-direction: row;
+    width: 900px; /* Adjust as needed */
+    height: 600px; /* Adjust as needed */
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 1;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.left-panel {
+    flex: 0 0 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #004a99;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border-right: 1px solid rgba(255, 255, 255, 0.18);
+    position: relative;
+}
+
+.left-panel img {
+    max-width: 80%;
+    height: auto;
+}
+
+.left-panel h1 {
+    font-size: 2.5rem;
+}
+
+.left-panel p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.login-form-wrapper {
+    flex: 0 0 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+.login-form-wrapper h2 {
+    margin: 0 0 5px;
+    color: #004a99;
+    font-size: 2.5rem;
+    text-align: center; /* Align to center as per image */
+    width: 100%;
+    max-width: 350px; /* Match form width */
+}
+
+.login-form-wrapper .subtitle {
+    margin: 0 0 30px;
+    color: #333;
+    text-align: center; /* Align to center as per image */
+    font-size: 0.9rem;
+    width: 100%;
+    max-width: 350px; /* Match form width */
+}
+
+/* Input Fields */
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 350px; /* Limit input width */
+}
+
+.input-group i {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+.input-group .fa-eye, .input-group .fa-eye-slash {
+    left: auto;
+    right: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 45px 10px 45px; /* Adjusted padding for eye icon */
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+
+
+/* Login Button */
+.login-button {
+    width: 100%;
+    max-width: 350px; /* Match form width */
+    padding: 10px;
+    background: #007bff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background: #0056b3;
+}
+
+/* Footer */
+.login-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8rem;
+    color: #555;
+    background-color: rgba(255, 255, 255, 0.7); /* Add a background to make it visible */
+    z-index: 999; /* Increased z-index */
+}
+
+/* Error Message */
+.error-message {
+    color: #d93025;
+    font-size: 0.8rem;
+    margin-top: -15px;
+    margin-bottom: 10px;
+    padding-left: 15px;
+    width: 100%;
+    max-width: 350px; /* Match form width */
+}
